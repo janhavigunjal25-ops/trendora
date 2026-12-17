@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trendora | Colourful things for everyday life</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="loader"><i></i></div>
+<header>
+  <a class="logo" href="#home">Trendora</a>
+  <nav id="menu"><a href="#categories">Categories</a><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#deals">Deals</a></nav>
+  <div class="tools">
+    <input id="search" type="search" placeholder="Search products" aria-label="Search products">
+    <button data-act="login" id="userBtn">Sign in</button>
+    <a href="#wishlist" aria-label="Wishlist">♥ <b id="wishCount">0</b></a>
+    <button data-act="cart" aria-label="Open cart">🛍 <b id="cartCount">0</b></button>
+    <button data-act="menu" class="burger" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+<main>
+<section class="view" id="home">
+  <div class="hero">
+    <div class="hero-copy">
+      <h1>Wear the wow. Live out loud.</h1>
+      <p>Fashion, tech, beauty and home finds that refuse to be beige.</p>
+      <a class="btn magnet" href="#shop">Shop the drop</a> <a class="btn alt magnet" href="#collections">See collections</a>
+      <dl><div><dt data-count="24">0</dt><dd>products</dd></div><div><dt data-count="4">0</dt><dd>categories</dd></div><div><dt data-count="10">0</dt><dd>% off with TREND10</dd></div></dl>
+    </div>
+    <div class="stage" id="stage"><span class="prism" data-speed=".15"></span><span class="orb o1" data-speed=".35"></span><span class="orb o2" data-speed="-.2"></span><div id="heroCards"></div></div>
+  </div>
+  <div class="marquee" aria-hidden="true"><p>New drops ✦ Big colour ✦ Zero boring ✦ New drops ✦ Big colour ✦ Zero boring ✦ New drops ✦ Big colour ✦ Zero boring ✦ New drops ✦ Big colour ✦ Zero boring ✦ New drops ✦ Big colour ✦ Zero boring ✦ New drops ✦ Big colour ✦ Zero boring ✦ </p></div>
+  <div class="section" id="categories"><h2>Pick your mood</h2><div class="cats" id="cats"></div></div>
+  <div class="section" id="shop"><h2 id="shopTitle">Trending now</h2>
+    <div class="bar"><div id="filters"></div><select id="sort" aria-label="Sort products"><option value="">Most popular</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="rate">Top rated</option></select></div>
+    <div class="grid" id="products"></div><p class="center"><button class="btn alt" data-act="more" id="more">Show more products</button></p></div>
+  <div class="section" id="collections"><h2>Featured collections</h2><div class="collections" id="colls"></div></div>
+  <div class="section" id="best"><h2>Best sellers</h2><div class="rail" id="bestRail"></div></div>
+  <div class="section deal tilt" id="deals"><div><h2>Take 10% off everything</h2><p>Use code <strong>TREND10</strong> at checkout.</p><button class="btn magnet" data-act="deal">Apply my discount</button></div><p class="timer">Today ends in <b id="timer"></b></p></div>
+  <div class="section"><h2>Shoppers say</h2><p>Sample reviews for this demo store.</p><div class="reviews">
+    <blockquote>★★★★★<p>The headphones look even louder in person. In a good way.</p><cite>Aanya, Pune</cite></blockquote>
+    <blockquote>★★★★★<p>My desk finally has a personality, thanks to that lamp.</p><cite>Kabir, Delhi</cite></blockquote>
+    <blockquote>★★★★☆<p>Checkout was quick and the sneakers go with everything.</p><cite>Meera, Kochi</cite></blockquote></div></div>
+  <form class="section news" id="news"><h2>Get the next drop first</h2><input type="email" required placeholder="you@example.com" aria-label="Email address"><button class="btn">Subscribe</button></form>
+</section>
+<section class="view section" id="wishlist" hidden><h2>Your wishlist</h2><div class="grid" id="wishGrid"></div></section>
+<section class="view section" id="checkout" hidden><h2>Checkout</h2>
+  <div class="checkout">
+    <form id="order">
+      <button type="button" class="google wide" data-act="google"><b>G</b> Continue with Google</button>
+      <label>Full name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Mobile (10 digits)<input name="phone" type="tel" required pattern="[0-9]{10}"></label>
+      <label class="wide">Address<textarea name="address" required autocomplete="street-address"></textarea></label>
+      <label>City<input name="city" required></label>
+      <label>State<input name="state" required></label>
+      <label>PIN code<input name="pin" required pattern="[0-9]{6}" inputmode="numeric"></label>
+      <label>Payment (simulated)<select name="pay"><option>Cash on delivery</option><option>UPI (demo)</option></select></label>
+      <button class="btn wide">Place demo order</button>
+    </form>
+    <aside><h3>Order summary</h3><div id="summary"></div><div class="promo"><input id="code" placeholder="Promo code" aria-label="Promo code"><button data-act="promo">Apply</button></div></aside>
+  </div></section>
+<section class="view section done" id="success" hidden><div id="receipt"></div><a class="btn" href="#shop">Keep shopping</a></section>
+</main>
+<footer>
+  <div><a class="logo" href="#home">Trendora</a><p>A demo storefront. No real orders or payments.</p></div>
+  <div><a href="#shop">Shop all</a><a href="#wishlist">Wishlist</a><button data-info="Shipping is free over ₹4,999, otherwise ₹149. This is demo information.">Shipping</button><button data-info="Demo policy: returns accepted within 7 days of delivery.">Returns</button><button data-info="Your cart, wishlist, session and last order stay in this browser's localStorage.">Privacy</button></div>
+  <div><a href="https://instagram.com" target="_blank" rel="noopener">◎ Instagram</a><a href="https://x.com" target="_blank" rel="noopener">𝕏 X</a><a href="https://youtube.com" target="_blank" rel="noopener">▶ YouTube</a></div>
+</footer>
+<dialog id="modal"><button class="x" data-act="close" aria-label="Close">✕</button><div id="modalBody"></div></dialog>
+<dialog id="drawer"><button class="x" data-act="close" aria-label="Close">✕</button><h2>Your cart</h2><div id="cartBody"></div></dialog>
+<div id="toast" popover="manual" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>

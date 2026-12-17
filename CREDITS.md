@@ -1,0 +1,54 @@
+# Photo credits
+
+- Samsung Mobile: Vis M, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24.jpg
+- Nike T Shirt: Janhavi, Own photo, no web source
+- Apple Laptop: AzureSaturn, CC0, https://commons.wikimedia.org/wiki/File:MacBook_Air_(15-inch,_M4,_Silver).jpg
+- Adidas Shoes: Janhavi, Own photo, no web source
+- Sony Headphones: Janhavi, Own photo, no web source
+- Sony PlayStation 5 Slim: Janhavi, Own photo, no web source
+- Nike Dri FIT Training T Shirt: Janhavi, Own photo, no web source
+- Nike Sports Hoodie: Janhavi, Own photo, no web source
+- Nike Running Shorts: Janhavi, Own photo, no web source
+- Nike Womens Sports Leggings: Janhavi, Own photo, no web source
+- Nike Track Jacket: Janhavi, Own photo, no web source
+- Nike Polo Shirt: Janhavi, Own photo, no web source
+- Nike Training Tank Top: Janhavi, Own photo, no web source
+- Nike Compression Tights: Janhavi, Own photo, no web source
+- Nike Fleece Sweatshirt: Janhavi, Own photo, no web source
+- Nike Sports Bra: Janhavi, Own photo, no web source
+- Adidas Essentials Hoodie: Janhavi, Own photo, no web source
+- Adidas Training Jersey: Janhavi, Own photo, no web source
+- Adidas Track Pants: Janhavi, Own photo, no web source
+- Adidas Windbreaker Jacket: Janhavi, Own photo, no web source
+- Adidas Running Shorts: Janhavi, Own photo, no web source
+- Adidas Three Stripes T Shirt: Janhavi, Own photo, no web source
+- Adidas Yoga Leggings: Janhavi, Own photo, no web source
+- Adidas Cotton Polo: Janhavi, Own photo, no web source
+- Adidas Crew Sweatshirt: Janhavi, Own photo, no web source
+- Prestige Pressure Cooker: Janhavi, Own photo, no web source
+- Prestige Induction Cooktop: Janhavi, Own photo, no web source
+- Prestige Pop Up Toaster: Janhavi, Own photo, no web source
+- Prestige Electric Kettle: Janhavi, Own photo, no web source
+- Havells Air Conditioner: Janhavi, Own photo, no web source
+- Havells Ceiling Fan: Janhavi, Own photo, no web source
+- Havells Water Purifier: Janhavi, Own photo, no web source
+- Havells Storage Geyser: Janhavi, Own photo, no web source
+- LG Microwave Oven: Janhavi, Own photo, no web source
+- LG Front Load Washing Machine: Janhavi, Own photo, no web source
+- LG Double Door Refrigerator: Janhavi, Own photo, no web source
+- LG Vacuum Cleaner: Janhavi, Own photo, no web source
+- Nike Metcon Training Shoes: Janhavi, Own photo, no web source
+- Nike Sports Slides: Janhavi, Own photo, no web source
+- Nike Basketball Shoes: Janhavi, Own photo, no web source
+- Nike Trail Running Shoes: Janhavi, Own photo, no web source
+- Nike Flex Runner Shoes: Janhavi, Own photo, no web source
+- Adidas Ultraboost Shoes: Janhavi, Own photo, no web source
+- Adidas Stan Smith Shoes: Janhavi, Own photo, no web source
+- Adidas Superstar Shoes: Janhavi, Own photo, no web source
+- Adidas Duramo Running Shoes: Janhavi, Own photo, no web source
+- Adidas Copa Football Shoes: Janhavi, Own photo, no web source
+- Adidas Comfort Sandals: Janhavi, Own photo, no web source
+- Adidas Forum Low Shoes: Janhavi, Own photo, no web source
+- Adidas Predator Football Shoes: Janhavi, Own photo, no web source
+- Adidas Terrex Hiking Shoes: Janhavi, Own photo, no web source
+- Adidas Gazelle Shoes: Janhavi, Own photo, no web source
