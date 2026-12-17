@@ -380,7 +380,7 @@ async function loadProductsFromAPI() {
 }));
 
     refreshDatabaseProducts();
-    toast(`Loaded ${PRODUCTS.length} products from MySQL!`);
+    toast(`Loaded ${PRODUCTS.length} products!`);
   } catch (error) {
     console.error('Product API error:', error);
     toast('Could not reach the API. Showing demo products.');
